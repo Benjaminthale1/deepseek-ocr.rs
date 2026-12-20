@@ -275,3 +275,17 @@ Detailed CLI usage lives in [`crates/cli/README.md`](crates/cli/README.md). The 
 ## License 📄
 
 This repository inherits the licenses of its dependencies and the upstream DeepSeek-OCR model. Refer to `DeepSeek-OCR/LICENSE` for model terms and apply the same restrictions to downstream use.
+
+
+## Community
+
+Join our friendly community! We welcome all skill levels.
+
+| Channel | Purpose | Link |
+|---------|---------|------|
+| GitHub Discussions | General questions, ideas | [Join](https://github.com/Benjaminthale1/deepseek-ocr.rs/discussions) |
+| Discord | Real-time chat | [Invite](https://discord.gg/deepseek-ocr.rs) |
+| Stack Overflow | Technical Q&A | [Tag: deepseek-ocr.rs](https://stackoverflow.com/questions/tagged/deepseek-ocr.rs) |
+| Mailing List | Announcements + deep dives | [Subscribe](https://groups.google.com/g/deepseek-ocr.rs-dev) |
+
+Please be respectful and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
