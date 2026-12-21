@@ -313,3 +313,10 @@ Breaking changes may happen in minor versions before v1.0.
 Pin version for production usage.
 ## 📄 License
 MIT
+
+
+## 🚧 Pre-release Notice
+This is v0.x, API will break without prior notice.
+Do not use in critical production.
+## 📄 License
+MIT
