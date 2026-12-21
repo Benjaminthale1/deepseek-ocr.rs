@@ -306,3 +306,10 @@ Contact us privately:
 4. Publish CVE advisory on the agreed date
 
 **Do not disclose publicly before we have a fix.**
+
+
+## 🧪 Test Framework
+Breaking changes may happen in minor versions before v1.0.
+Pin version for production usage.
+## 📄 License
+MIT
